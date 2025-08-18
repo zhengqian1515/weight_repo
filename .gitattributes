@@ -1,0 +1,7 @@
+fold_1 filter=lfs diff=lfs merge=lfs -text
+fold_2 filter=lfs diff=lfs merge=lfs -text
+fold_3 filter=lfs diff=lfs merge=lfs -text
+fold_4 filter=lfs diff=lfs merge=lfs -text
+looklook.py filter=lfs diff=lfs merge=lfs -text
+modify.py filter=lfs diff=lfs merge=lfs -text
+fold_0 filter=lfs diff=lfs merge=lfs -text
